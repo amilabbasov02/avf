@@ -1,0 +1,130 @@
+.infoSection {
+  padding: 60px 0;
+  background-color: #FFFFFF;
+}
+
+.infoGrid {
+  gap: 32px;
+  display: flex;
+}
+
+.infoCard {
+  display: flex;
+  padding: 64px 48px;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  flex: 1 0 0;
+  border-radius: 16px;
+}
+
+.darkCard {
+  background-color: #101824;
+}
+
+.lightCard {
+  background-color: #F0F2F5;
+}
+
+.cardIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96px;
+  height: 96px;
+}
+
+.cardTitle {
+  overflow: hidden;
+  color: #FFF;
+  text-align: center;
+  text-overflow: ellipsis;
+  font-family: Oswald;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 44px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.darkCard .cardTitle {
+  color: #FFFFFF;
+}
+
+.lightCard .cardTitle {
+  color: #15191F;
+}
+
+.cardButton {
+  padding: 12px 32px;
+  font-family: 'Oswald', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.darkButton {
+  display: flex;
+  height: 64px;
+  padding: 0 24px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 8px;
+  background: #3EC9F0;
+  color: #04313D;
+  font-family: Oswald;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.darkButton:hover {
+  background-color: #2DB8D8;
+}
+
+.lightButton {
+  border-radius: 8px;
+  background: #DDE1EB;
+  display: flex;
+  height: 64px;
+  padding: 0 24px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: #15191F;
+  font-family: Oswald;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.lightButton:hover {
+  background-color: #C8CDD9;
+}
+
+@media (max-width: 768px) {
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .infoCard {
+    padding: 40px 24px;
+    min-height: auto;
+  }
+
+  .cardTitle {
+    font-size: 20px;
+  }
+}

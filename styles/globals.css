@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.gameSwiper .swiper-pagination-bullet {
+    background-color: #fff;
+    opacity: 0.5;
+    transition: opacity 0.3s;
+}
+.container {
+    width: 1360px !important;
+    margin: 0 auto;
+}
+.gameSwiper .swiper-pagination-bullet-active {
+    opacity: 1;
+}
+.swiper-button-next,
+.swiper-button-prev {
+    color: #fff !important;
+}
+.swiper-pagination-clickable .swiper-pagination-bullet{
+  border-radius: 1px;
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.16);
+  width: 24px;
+  height: 4px;
+  margin: 0 0.5px !important;
+}
+.swiper-pagination {
+  bottom: 0 !important;
+  max-width: 1360px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: right;
+}
+.swiper {
+  min-height: 200px;
+}
+.swiper-pagination-bullet-active {
+  border-radius: 1px !important;
+  background: #3EC9F0 !important;
+}
+.container {
+  width: 1360px;
+  margin: 0 auto;
+}
+.gameSwiper .swiper-pagination{
+  left: 50% !important;
+}
+/* Manshet Slider Pagination Styles */
+.manshetSwiper .swiper-pagination {
+  text-align: left;
+  padding: 0 14.5%;
+  top: 230px !important;
+}
+
+.manshetSwiper .swiper-pagination-bullet-active {
+  border-radius: 1px;
+  background: #3EC9F0;
+}
+.footer_partners_slider .swiper-pagination{
+  left: 0 !important;
+}
+.leagues_swiper .swiper-pagination{
+  transform: translate(0) !important;
+  left: 0 !important;
+  text-align: center !important;
+  bottom: 0 !important;
+}
+
+.teamGameSlider .swiper-pagination {
+  transform: translateY(0) !important;
+  left: auto !important;
+  text-align: center !important;
+}
+.teamGameSlider .swiper-pagination-clickable .swiper-pagination-bullet{
+  border-radius: 1px;
+  background: rgba(10, 30, 61, 0.16);
+}
+.teamGameSlider .swiper-pagination-clickable .swiper-pagination-bullet-active{
+  border-radius: 1px;
+  background: #0A86A8;
+}

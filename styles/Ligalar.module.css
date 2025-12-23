@@ -1,0 +1,1023 @@
+.page {
+  background: #0f1837;
+  color: #0f1837;
+}
+
+.hero {
+  background: linear-gradient(180deg, #101c44 0%, #0f1837 100%);
+  padding: 72px 0 56px;
+}
+
+.heroTitle {
+  font-family: 'Oswald', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin: 0 0 32px;
+}
+
+.heroClubs {
+  width: 100%;
+  display: block;
+}
+
+
+.clubCard {
+  background: linear-gradient(180deg, #f7f9fc 0%, #e8eef7 100%);
+  border-radius: 16px;
+  padding: 18px 14px;
+  text-align: center;
+  box-shadow: 0 18px 28px rgba(11, 23, 52, 0.24);
+  color: #1a233a;
+}
+
+.clubLogoWrap {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 8px;
+  display: grid;
+  place-items: center;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.clubLogoWrap img {
+  max-width: 64px;
+  max-height: 64px;
+  object-fit: contain;
+}
+
+.clubName {
+  font-family: 'Oswald', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  margin-bottom: 10px;
+  color: #0f1837;
+}
+
+.clubButton {
+  display: flex;
+  height: 32px;
+  padding: 0 16px;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  border-radius: 8px;
+  background: #C5CAD6;
+  cursor: pointer;
+  color: #2E3C52;
+  font-family: Oswald, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+  border: none;
+  text-decoration: none;
+}
+.cardBody a {
+  text-decoration: none;
+}
+
+.clubButtonArrow {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.tableSection {
+  background: #EFF4FC;
+  padding: 64px 0 96px;
+}
+
+.tabBar {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+  max-width: 1016px;
+}
+
+.tabButtons {
+  display: inline-flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.tabButton {
+  display: flex;
+  height: 40px;
+  padding: 0 16px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 8px;
+  border: 1px solid #DDE1EB;
+  color: #5B6D8A;
+  font-family: Oswald, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: uppercase;
+  background: transparent;
+  cursor: pointer;
+}
+
+.tabButtonActive {
+  border-radius: 8px;
+  background: #254F8F;
+  color: #FFF;
+  font-family: Oswald,sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: uppercase;
+}
+.selectorRow {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+  min-width: 300px;
+}
+
+.selectorGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Oswald', sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  color: #5d6a84;
+  text-transform: uppercase;
+}
+
+.selectorLabel {
+  font-weight: 600;
+}
+
+.selector {
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid #c7d1e3;
+  background: #ffffff;
+  color: #1a233a;
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) 320px;
+  gap: 24px;
+  align-items: start;
+}
+
+.tableCard {
+  border: 1px solid #d6ddea;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 12px 34px rgba(12, 29, 62, 0.12);
+  overflow: hidden;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 60px 2fr repeat(6, 1fr);
+  align-items: center;
+  padding: 14px 16px;
+  gap: 8px;
+}
+
+.row + .row {
+  border-top: 1px solid #edf1f7;
+}
+
+.headerRow {
+  background: #f3f6fb;
+  color: #5b6d8a;
+  font-family: 'Oswald', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.rankHead,
+.clubHead,
+.headCell {
+  text-align: center;
+}
+
+.clubHead {
+  text-align: left;
+}
+
+.rankCell {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #3d434c;
+  text-align: center;
+}
+
+.clubCell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.clubBadge {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #f4f6fb;
+  color: #6b7385;
+  font-size: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.teamLogo {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.teamName {
+  font-family: 'Roboto', sans-serif;
+  color: #1a233a;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.dataCell {
+  font-family: 'Roboto', sans-serif;
+  color: #3d434c;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.pointsCell {
+  font-weight: 700;
+  color: #0a86a8;
+}
+
+.leagueCard {
+  display: flex;
+  width: 316px;
+  padding: 24px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  border-radius: 8px;
+  background: #FFF;
+  box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.02);
+}
+
+.leagueTitle {
+  font-family: 'Oswald', sans-serif;
+  color: #15191F;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: uppercase;
+  margin: 0;
+  margin-bottom: 12px;
+}
+
+.leagueList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.leagueItem {
+  display: flex;
+  height: 48px;
+  padding: 10px 12px;
+  align-items: center;
+  gap: 10px;
+  align-self: stretch;
+  border-radius: 8px;
+  color: #75797F;
+  font-family: Roboto, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border: none;
+  outline: none;
+  width: 100%;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.2s all ease-in-out;
+}
+
+.leagueItemActive {
+  border-radius: 8px;
+  background: #EFF4FC;
+  color: #15191F;
+}
+
+.leagueItem:hover {
+  border-color: #EFF4FC;
+  background: #EFF4FC;
+}
+
+@media (max-width: 1200px) {
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .selectorRow {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 900px) {
+  .heroTitle {
+    font-size: 40px;
+  }
+
+  .row,
+  .headerRow {
+    grid-template-columns: 50px 2fr repeat(6, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .tabBar {
+    grid-template-columns: 1fr;
+  }
+
+  .selectorRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .heroTitle {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 540px) {
+  .row,
+  .headerRow {
+    grid-template-columns: 40px 2fr repeat(6, 72px);
+    padding: 12px 12px;
+  }
+
+  .tableCard {
+    overflow-x: auto;
+  }
+}
+.sliderSection {
+  background-color: #0A1E3D;
+  padding: 40px 0 0 0;
+}
+
+.sliderWrapper {
+    margin: 0 auto;
+    min-height: 180px; /* Adjust as needed */
+}
+
+.slideCard {
+  border-radius: 8px 8px 32px 8px;
+  background: linear-gradient(102deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.80) 100%);
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-family: 'Oswald', sans-serif;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #5B6D8A;
+}
+
+.leagueInfo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #007BFF; /* Blue color from image */
+  font-weight: 500;
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+}
+
+.team {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.teamName {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1A233A;
+}
+.bg_img{
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  
+}
+.gameTime {
+  color: #15191F;
+}
+.tourInfo {
+  color: #5B6D8A;
+}
+
+.leagueName {
+  color: #15191F;
+}
+
+.leagueGender {
+  color: #0A86A8;
+}
+.buttonContainer {
+  position: relative;
+  bottom: 30px;
+  z-index: 99;
+}
+
+.calendarButton {
+  display: flex;
+  height: 40px;
+  padding: 0 16px;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  border-radius: 8px;
+  background: #1A3052;
+  color: #FFF;
+  font-family: 'Oswald', sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+}
+.gameSwiper :global(.swiper) {
+  width: 100%;
+  overflow: hidden;
+}
+
+.gameSwiper :global(.swiper-wrapper) {
+  align-items: stretch;
+}
+
+.gameSwiper :global(.swiper-slide) {
+  height: auto;
+}
+.dropdownTrigger {
+  color: #5B6D8A;
+  font-family: Oswald,sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+  background: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.dropdownChevron {
+  font-size: 12px;
+  line-height: 1;
+  opacity: 0.8;
+}
+
+.dropdownMenu {
+  margin-top: 8px;
+  width: 100%;
+  min-width: 220px;
+  background: #ffffff;
+  border: 1px solid #c7d1e3;
+  border-radius: 12px;
+  box-shadow: 0 12px 34px rgba(12, 29, 62, 0.12);
+  overflow: hidden;
+  position: absolute;
+  z-index: 50;
+  top: 20px;
+}
+
+.selectorGroup {
+  position: relative; /* dropdownMenu absolute üçün lazımdır */
+}
+
+.dropdownItem {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a233a;
+
+  transition: background 0.15s ease;
+}
+
+.dropdownItem:hover {
+  background: #f3f6fb;
+}
+
+.dropdownItemActive {
+  background: #e4edff;
+}
+.tournamentSection {
+  background: #EFF4FC;
+  padding: 64px 0;
+}
+
+.sectionTitle {
+  font-family: 'Oswald', sans-serif;
+  color: #15191F;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: uppercase;
+  margin-bottom: 32px;
+  margin-top: 0;
+}
+
+.categoryButtons {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 40px;
+}
+
+.categoryButton {
+  padding: 12px 24px;
+  font-family: 'Oswald', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  background-color: #E8EBF0;
+  color: #5B6D8A;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.categoryButton:first-child {
+  border-radius: 8px 0 0 8px;
+}
+
+.categoryButton:last-child {
+  border-radius: 0 8px 8px 0;
+}
+
+.categoryButton.active {
+  background-color: #3B5998;
+  color: #FFFFFF;
+}
+
+.categoryButton:hover:not(.active) {
+  background-color: #D1D7E0;
+}
+
+.tablesWrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.tableTitle {
+  font-family: 'Oswald', sans-serif;
+  color: #15191F;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.tableTitle span{
+  color: #0A86A8;
+}
+
+/* Grid Table Header */
+.tableHeader {
+  display: grid;
+  grid-template-columns: 40px 1fr 50px 50px 105px 50px 75px 50px;
+  gap: 8px;
+  padding: 12px 0;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background: #FFF;
+  box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.02);
+}
+
+.headerCell {
+  font-family: 'Oswald', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #5B6D8A;
+  text-transform: uppercase;
+  text-align: center;
+  border-right: 1px solid #E4E8F2;
+  padding: 7px 0;
+}
+
+.headerCell:last-child {
+  border-right: none;
+}
+
+.teamHeaderCell {
+  text-align: left !important;
+  padding-left: 12px;
+  border-right: 1px solid #E4E8F2;
+  padding: 7px 0;
+}
+
+/* Grid Table Body */
+.tableBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 40px 1fr 50px 50px 105px 50px 75px 50px;
+  gap: 8px;
+  padding: 12px 0;
+  align-items: center;
+  border-radius: 8px;
+  background: #FFF;
+  box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.02);
+  margin-bottom: 8px;
+}
+
+
+.rankCell {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #3D434C;
+  text-align: center;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid #E4E8F2;
+}
+
+.teamCell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: 12px;
+  border-right: 1px solid #E4E8F2;
+}
+
+.teamLogo {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.teamName {
+  font-family: 'roboto', sans-serif;
+  overflow: hidden;
+  color: #3D434C;
+  text-overflow: ellipsis;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+
+}
+
+.dataCell {
+  font-family: 'Roboto', sans-serif;
+  color: #3D434C;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  padding: 0 12px;
+  border-right: 1px solid #E4E8F2;
+}
+
+.dataCell:last-child {
+  border-right: none;
+}
+
+.pointsCell {
+  font-weight: 700;
+  color: #1A233A;
+}
+
+.moreButton {
+  display: flex;
+  height: 40px;
+  padding: 0 16px;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  color: #15191F;
+  font-family: 'Oswald', sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+  border-radius: 8px;
+  background: #DDE1EB;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 16px;
+}
+.moreButton svg path {
+  transition: all 0.3s ease;
+}
+
+.moreButton:hover {
+  background-color: #3B5998;
+  color: #FFFFFF;
+  border-color: #3B5998;
+}
+.moreButton:hover svg path {
+  fill: #FFFFFF;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .tablesWrapper {
+    grid-template-columns: 1fr;
+  }
+  
+  .tableHeader,
+  .tableRow {
+    grid-template-columns: 35px 1fr 45px 45px 70px 45px 55px 45px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sectionTitle {
+    font-size: 36px;
+  }
+  
+  
+  .categoryButtons {
+    flex-wrap: wrap;
+  }
+  
+  .categoryButton {
+    flex: 1 1 50%;
+    border-radius: 8px;
+    margin: 4px;
+  }
+  
+  .tableHeader,
+  .tableRow {
+    grid-template-columns: 30px 1fr 40px 40px 65px 40px 50px 40px;
+    gap: 4px;
+  }
+  
+  .teamLogo {
+    width: 30px;
+    height: 30px;
+  }
+  
+  .teamName {
+    font-size: 14px;
+  }
+  
+  .dataCell,
+  .rankCell {
+    font-size: 14px;
+  }
+  
+  .headerCell {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tableHeader,
+  .tableRow {
+    grid-template-columns: 25px 1fr 35px 35px 60px 35px 45px 35px;
+    gap: 2px;
+  }
+  
+  .teamCell {
+    gap: 8px;
+    padding-left: 8px;
+  }
+  
+  .teamLogo {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .teamName {
+    font-size: 12px;
+  }
+  
+  .dataCell,
+  .rankCell {
+    font-size: 12px;
+  }
+  
+  .headerCell {
+    font-size: 10px;
+  }
+}
+/* RESULTS CARD */
+.resultsCard {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.roundBlock + .roundBlock {
+  border-top: 1px solid #edf1f7;
+}
+
+.roundTitle {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 8px;
+  color: #15191F;
+  font-family: "Oswald", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  width: 100%;
+  border-radius: 8px;
+  background: #FFF;
+  box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.02);
+  padding: 12px;
+}
+
+.matchList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 8px;
+}
+
+.matchRow {
+  background: #ffffff;
+  border: 1px solid #edf1f7;
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.matchMeta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.metaPill {
+  display: flex;
+  height: 24px;
+  padding: 0 8px;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  border-radius: 8px;
+  background: #F0F5FC;
+  color: #5B6D8A;
+  font-family: Oswald,sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.matchTeams {
+  display: grid;
+  grid-template-columns: 1fr 90px 1fr;
+  align-items: center;
+  gap: 10px;
+}
+
+.teamSide {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding-left: 12px;
+}
+
+.teamSide:first-child{
+  border-left: 1px solid #E4E8F2;
+}
+
+.teamSideRight {
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.matchLogo {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  flex: 0 0 auto;
+}
+
+.matchTeamName {
+  overflow: hidden;
+  color: #75797F;
+  text-overflow: ellipsis;
+  font-family: Roboto, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.winner .matchTeamName,.upcomingMatches .matchTeamName{
+  color: #3D434C;
+  font-weight: 700;
+}
+
+.scoreBox {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: #15191F;
+  font-family: Oswald,sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 26px; /* 130% */
+  text-transform: uppercase;
+}
+
+/* Placeholder (Növbəti oyunlar üçün) */
+.placeholderCard {
+  border: 1px solid #d6ddea;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 12px 34px rgba(12, 29, 62, 0.12);
+  padding: 18px;
+  font-family: "Roboto", sans-serif;
+  color: #5b6d8a;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .matchRow {
+    grid-template-columns: 1fr;
+  }
+  .matchTeams {
+    grid-template-columns: 1fr 80px 1fr;
+  }
+}

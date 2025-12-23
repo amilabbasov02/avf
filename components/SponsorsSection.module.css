@@ -1,0 +1,64 @@
+.sponsorsSection {
+  padding: 60px 32px;
+  background: #EDF3FC;
+}
+
+.sectionTitle {
+  color: #15191F;
+  text-align: center;
+  font-family: Oswald;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 44px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.sponsorsGrid {
+  display: grid;
+  grid-template-columns: repeat(8, 211px);
+  gap: 20px;
+}
+
+.sponsorItem {
+    display: flex;
+    height: 88px;
+    padding: 0 8px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border-radius: 8px;
+    background: #FFF;
+    width: 100%;
+    cursor: pointer;
+}
+
+.sponsorLogo {
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.sponsorItem:hover .sponsorLogo {
+  filter: grayscale(0);
+}
+
+@media (max-width: 768px) {
+  .sponsorsGrid {
+    gap: 10px;
+  }
+  
+  .sponsorItem {
+    padding: 10px;
+  }
+  
+  .sectionTitle {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+}

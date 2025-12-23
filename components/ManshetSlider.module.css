@@ -1,0 +1,60 @@
+.sliderContainer {
+  width: 100%;
+  height: 686px;
+  position: relative;
+}
+
+.slide {
+  width: 100%;
+  height: 686px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, #0A1E3D 0%, rgba(10, 30, 61, 0.50) 100%);
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  font-family: 'Oswald', sans-serif;
+}
+
+.title {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+  max-width: 900px; /* Adjust as needed */
+  text-transform: uppercase;
+  color: #FFF;
+  font-size: 64px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 72px;
+  text-transform: uppercase;
+}
+
+.link {
+  display: inline-block;
+  color: #FFF;
+  font-family: 'Oswald', sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+  text-decoration: none;
+  margin-top: 24px;
+}

@@ -1,0 +1,127 @@
+.header {
+  background-color: #0A1E3D;
+  padding: 20px 40px;
+  font-family: 'Oswald', sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 1360px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logoContainer img {
+  height: 50px;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav li {
+  margin: 0 15px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+}
+
+.langSelector {
+  color: white;
+  margin-right: 20px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.langSelector svg {
+  margin-left: 5px;
+}
+
+.searchIcon {
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.liveButton {
+  background: #BD364F;
+  border-radius: 8px;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.socialDock {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 6px 6px 6px 0;
+  z-index: 999;
+}
+
+.dockButton {
+  display: flex;
+  width: 40px;
+  height: 48px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.80) 100%);
+  box-shadow: 0 0 6px 0 rgba(117, 121, 127, 0.30) inset;
+  text-decoration: none;
+}
+
+.dockButton:hover {
+  transform: translateX(-2px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+  background: #fff;
+}
+.dockButton span{
+  color: #0A1E3D;
+  font-family: Oswald , sans-serif;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.24px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.dockButton:first-child{
+  border-radius: 8px;
+  background: linear-gradient(180deg, rgba(189, 54, 79, 0.96) 0%, rgba(189, 54, 79, 0.80) 100%);
+  box-shadow: 0 0 6px 0 rgba(117, 121, 127, 0.30) inset;
+}
+.dockButton:first-child span{
+  color: #FAE1E6;
+  font-family: Oswald,sans-serif;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.24px;
+  text-transform: uppercase;
+}

@@ -1,0 +1,430 @@
+.main {
+  background: #ffffff;
+  color: #1a233a;
+  min-height: 100vh;
+}
+
+.hero {
+  background: #102A52;
+  color: #ffffff;
+  padding: 64px 0 32px;
+  position: relative;
+  overflow: hidden;
+}
+.backLink{
+  color: #FFF;
+  font-family: Oswald, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.hero > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.heroTop {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.heroLogoWrap {
+  display: flex;
+  width: 140px;
+  height: 140px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 80px;
+  background: #FFF;
+  margin-right: 24px;
+}
+
+.heroContent{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.heroLogoWrap img {
+  width: 104px;
+  height: 104px;
+  flex-shrink: 0;
+  aspect-ratio: 1/1;
+}
+
+.heroTitle {
+  font-family: 'Oswald', sans-serif;
+  color: #FFF;
+  font-size: 64px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 72px; /* 112.5% */
+  text-transform: uppercase;
+}
+
+.aboutCard {
+  border: 1px solid #E4E6EB;
+  background: #EFF4FC;
+  padding: 48px;
+
+}
+.aboutCard .aboutCardContent{
+  display: flex;
+  gap: 32px;
+}
+
+.aboutText{
+  display: flex;
+  max-width: 664px;
+  width: 100%;
+  padding: 48px 32px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  align-self: stretch;
+  border-radius: 12px;
+  background: #FFF;
+}
+
+.aboutText h3 {
+  font-family: 'Oswald', sans-serif;
+  color: #15191F;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  margin-top: 0;
+}
+
+.aboutText p {
+  color: #15191F;
+  font-family: Roboto, sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px; /* 155.556% */
+  margin: 0;
+}
+
+.aboutImage {
+  width: 664px;
+  height: auto;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.aboutImage img {
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.summaryStrip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.summaryItem {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 16px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  min-width: 140px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 40, 85, 0.2);
+}
+
+.summaryItem:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 12px 30px rgba(0, 40, 85, 0.3);
+}
+
+.summaryLabel {
+  font-family: 'Oswald', sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 6px;
+}
+
+.summaryValue {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.section {
+  padding: 80px 0;
+  background: #ffffff;
+  position: relative;
+  border-bottom: 1px solid #E4E6EB;
+}
+
+.sectionTitle {
+  color: #15191F;
+  font-family: Oswald, sans-serif;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.cardGrid {
+  display: flex;
+  gap: 24px;
+  max-width: 1360px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.personAboutContainer{
+  color: #FFF;
+  font-family: Roboto, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  display: flex;
+  gap: 12px;
+}
+
+.personNumber{
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  width: 40px;
+  height: 40px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 32px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.80) 100%);
+  box-shadow: 0 0 6px 0 rgba(117, 121, 127, 0.30) inset;
+  color: #254F8F;
+  text-align: center;
+  font-family: Oswald, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.personCard {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0, 40, 85, 0.1);
+  border: 1px solid rgba(0, 40, 85, 0.1);
+  transition: all 0.4s ease;
+  position: relative;
+  max-width: 316px;
+  width: 100%;
+}
+
+.personCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 316px;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 30, 61, 0.00) 50%,
+    #102A52 100%
+  );
+  z-index: 9;
+}
+
+.personCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 60px rgba(0, 40, 85, 0.15);
+}
+
+.personPhoto {
+  width: 100%;
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, #f0f2f8 0%, #e8eaf2 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.personPhoto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.personCard:hover .personPhoto img {
+  transform: scale(1.05);
+}
+
+.photoPlaceholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #002855 0%, #004080 100%);
+  display: grid;
+  place-items: center;
+  font-family: 'Oswald', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.personMeta {
+  display: flex;
+  padding: 16px 24px 20px 24px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  align-self: stretch;
+  background: #102A52;
+}
+
+.personName {
+  overflow: hidden;
+  color: #FFF;
+  text-overflow: ellipsis;
+  font-family: Oswald, sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px; /* 140% */
+  text-transform: uppercase;
+}
+
+.personRole {
+  display: flex;
+  height: 32px;
+  padding: 0 12px;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  border-radius: 8px;
+  background: #3EC9F0;
+  color: #04313D;
+  font-family: Oswald, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.teamGameSlider {
+  padding: 32px 0;
+  border-bottom: 1px solid #E4E6EB;
+}
+
+
+@media (max-width: 1024px) {
+  .heroTitle {
+    font-size: 36px;
+  }
+  
+  .aboutCard {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px;
+  }
+  
+  .cardGrid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 40px 0 30px;
+  }
+  
+  .heroTop {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+  }
+  
+  .heroTitle {
+    font-size: 28px;
+  }
+  
+  .aboutCard {
+    padding: 20px;
+    gap: 20px;
+  }
+  
+  .aboutText h3 {
+    font-size: 20px;
+  }
+  
+  .summaryStrip {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .summaryItem {
+    min-width: 200px;
+  }
+  
+  .section {
+    padding: 60px 0;
+  }
+  
+  .sectionTitle {
+    font-size: 26px;
+  }
+  
+  .cardGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .personCard {
+    max-width: 350px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroTitle {
+    font-size: 24px;
+  }
+  
+  .summaryItem {
+    min-width: 160px;
+    padding: 12px 16px;
+  }
+  
+  .summaryValue {
+    font-size: 14px;
+  }
+}
